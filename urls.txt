@@ -1,0 +1,5 @@
+https://example.com
+http://insecure-website.com
+https://bit.ly/3xyztest
+http://fakesite.com/login
+
