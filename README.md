@@ -109,3 +109,8 @@ Cybersecurity Enthusiast & Developer
 
 If you like this project, feel free to ⭐ the repo on GitHub!
 
+## OUTPUT
+
+![Image](https://github.com/user-attachments/assets/712573dd-c4bc-42b7-a97a-ded3813744d2)
+
+
